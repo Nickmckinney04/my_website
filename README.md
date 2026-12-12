@@ -1,2 +1,2 @@
-# my_website
-My personal website
+# Nicholas McKinney
+My personal resume website
